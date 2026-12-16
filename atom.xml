@@ -81,10 +81,10 @@
 <h2 id="完成的功能"><a href="#完成的功能" class="headerlink" title="完成的功能"></a>完成的功能</h2><p>不用登录小米账户，直接解锁BL<br>刷入eu版系统，eu版是欧洲民间根据中文rom修改的，eea版欧洲官方，这次使用eu版<br>eu版系统无法OTA更新<br>使用到的工具和rom链接，均通过官方链接下载<br><a href="https://pan.baidu.com/s/1GjJseZpMjkZXj0NJMCVELQ?pwd=6nta">https://pan.baidu.com/s/1GjJseZpMjkZXj0NJMCVELQ?pwd=6nta</a></p>
 <h2 id="我的设备"><a href="#我的设备" class="headerlink" title="我的设备"></a>我的设备</h2><p>电脑win11<br>手机国行小米14，系统版本HyperOS 3.0.307.0</p>
 <h2 id="适用人群"><a href="#适用人群" class="headerlink" title="适用人群"></a>适用人群</h2><p>对隐私较敏感，动手理解能力强，爱折腾的</p>
-<h2 id="不适用人群"><a href="#不适用人群" class="headerlink" title="不适用人群"></a>不适用人群</h2><p>依赖小米云服务，例如小爱同学，NFC的</p>]]>
+<h2 id="不适用人群"><a href="#不适用人群" class="headerlink" title="不适用人群"></a>不适用人群</h2><p>依赖小米云服务，例如小爱同学，NFC钱包的</p>]]>
     </summary>
     <title>小米14解锁BL并刷EU版系统</title>
-    <updated>2026-10-19T00:30:42.661Z</updated>
+    <updated>2026-12-16T04:59:07.411Z</updated>
   </entry>
   <entry>
     <author>
@@ -511,9 +511,9 @@
       <name>Andy</name>
     </author>
     <category term="程序" scheme="https://andi.wang/categories/%E7%A8%8B%E5%BA%8F/"/>
+    <category term="javascript" scheme="https://andi.wang/tags/javascript/"/>
     <category term="html" scheme="https://andi.wang/tags/html/"/>
     <category term="投资" scheme="https://andi.wang/tags/%E6%8A%95%E8%B5%84/"/>
-    <category term="javascript" scheme="https://andi.wang/tags/javascript/"/>
     <id>https://andi.wang/2024/12/13/%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%8A%95%E8%B5%84%E8%A1%8C%E6%83%85/</id>
     <link href="https://andi.wang/2024/12/13/%E5%8D%95%E9%A1%B5%E9%9D%A2%E6%8A%95%E8%B5%84%E8%A1%8C%E6%83%85/"/>
     <published>2024-12-13T02:59:22.000Z</published>
